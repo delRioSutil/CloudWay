@@ -1,6 +1,7 @@
 
 
 from fastapi import FastAPI
+
 from app.api.health import health_router
 
 app = FastAPI(title="CloudWay API")
