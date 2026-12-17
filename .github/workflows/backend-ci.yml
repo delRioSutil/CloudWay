@@ -39,4 +39,9 @@ jobs:
         run: uv run --locked ruff check .
 
       - name: Run tests
+        env:
+          POSTGRES_USER: test_user
+          POSTGRES_PASSWORD: test_password
+          POSTGRES_DB: test_db
+          POSTGRES_HOST: localhost
         run: uv run --locked python -m pytest
